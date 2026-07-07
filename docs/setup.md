@@ -10,7 +10,7 @@ timestamp: 2026-07-06T00:00:00Z
 
 ## Requirements
 
-- Node.js compatible with the project `.nvmrc`.
+- Node.js compatible with the project `.nvmrc` (`16`).
 - Yarn 1.22.17 on Netlify, or npm locally as documented in README.
 - Hugo is provided through `hugo-bin` for npm scripts.
 
